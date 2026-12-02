@@ -1,0 +1,19 @@
+# Backend API & Validation
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+requests
+
+# LangGraph, LangChain & Gemini
+langgraph
+langgraph-checkpoint-sqlite>=3.1.2
+langchain-core
+langchain-google-genai
+
+# Local Voice Loop (STT & TTS)
+faster-whisper>=1.2.1
+edge-tts
+sounddevice==0.5.3
+soundfile
+numpy
